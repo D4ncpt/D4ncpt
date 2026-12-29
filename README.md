@@ -9,7 +9,6 @@ I like the part of a project where you have to figure out how the next person wi
 - [Check in twice](https://d4ncpt.com/#work/events) and see what the volunteer sees when a guest returns.
 - [Follow an interview](https://d4ncpt.com/#work/schedule) through the four views I designed for our two-day virtual career fair at ISEA.
 - [Explore a valuation](https://d4ncpt.com/#work/ma) from a simulated acquisition at Penn State.
-- [Review your résumé against a job description](skills/jd-to-resume/SKILL.md) with a free Markdown guide you can give to your AI assistant.
 
 I’m sharing [the code behind my portfolio](https://github.com/D4ncpt/d4ncpt.com) for students who want to show how their work functions after the original event or website is gone.
 
